@@ -1,0 +1,14 @@
+---
+import Main from "../Layouts/Main.layout.astro";
+import CustomTitle from "../components/CustomTitle.astro";
+---
+<Main title="About">
+    <h1>Hola mundo</h1>
+    <CustomTitle title="Custom title"/>
+</Main>
+<!--<style is:global>-->
+<style is:raw>
+    h1 {
+        color: red;
+    }
+</style>
